@@ -32,14 +32,8 @@ jobs:
   build-webgl:
     name: Build WebGL (Unity 6000.3.10f1)
     runs-on: ubuntu-latest
-    # First run imports ~38k files cold; the stage 1 local build took
-    # ~24 minutes after import on a small cell. Leave real headroom.
     timeout-minutes: 180
     steps:
-      # The unityci/editor WebGL image is ~7 GB compressed (~20 GB on
-      # disk) and this project checks out at ~3.5 GB, which overflows a
-      # stock runner's free disk. Reclaim the preinstalled toolchains
-      # this build never uses before pulling the image.
       - name: Free disk space for the Unity image
         uses: jlumbroso/free-disk-space@main
         with:
@@ -54,16 +48,9 @@ jobs:
       - name: Check out the project
         uses: actions/checkout@v4
         with:
-          # Single commit checkout; the repo is several GB of assets.
           fetch-depth: 1
-          # No Git LFS files in this project (largest file is ~40 MB),
-          # so leave LFS off.
           lfs: false
 
-      # Library caching is what makes repeat runs tolerable. Note: the
-      # local Library for this project is ~9.6 GB and GitHub's total
-      # cache allowance per repo is 10 GB, so expect evictions; the
-      # build still works on a cache miss, it just imports cold.
       - name: Cache the Library folder
         uses: actions/cache@v4
         with:
@@ -80,25 +67,14 @@ jobs:
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
         with:
-          # Exact editor version from ProjectSettings/ProjectVersion.txt.
-          # unity-builder resolves this to the unityci/editor image
-          # ubuntu-6000.3.10f1-webgl-<repo version>. Do NOT bump this to
-          # a newer 6000.x: Unity would upgrade the project on open.
           unityVersion: 6000.3.10f1
           targetPlatform: WebGL
-          # Assets/Editor/Stage1Build.cs, already in the project. It sets
-          # Strip Engine Code OFF, sets WebGL IL2CPP to OptimizeSize,
-          # builds Addressables content, then builds the Features Demo
-          # profile's 5 scenes and throws unless the BuildReport says
-          # Succeeded.
           buildMethod: Stage1Build.BuildWebGL
-          # The build method flips PlayerSettings at build time; do not
-          # let the dirty check abort the run.
           allowDirtyBuild: true
 
       - name: Return the license
+        if: always()
         continue-on-error: true
-              if: always()
         uses: game-ci/unity-return-license@v2
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
@@ -109,7 +85,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: anyrpg-uma-webgl
-          # Must match Stage1Build.OutputPath after the step 2 fix.
           path: build/WebGL
           if-no-files-found: error
           retention-days: 14
