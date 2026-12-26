@@ -31,15 +31,16 @@ jobs:
         env:
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
         run: |
           docker run --rm \
-            -e UNITY_EMAIL -e UNITY_PASSWORD \
+            -e UNITY_EMAIL -e UNITY_PASSWORD -e UNITY_LICENSE \
             -v "$PWD:/project" -w /project \
             unityci/editor:ubuntu-6000.3.10f1-webgl-3 \
             bash -c '
-              /opt/unity/Editor/Unity -batchmode -nographics -quit \
-                -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
-                -logFile /dev/stdout
+              export HOME=/tmp/unityhome
+              mkdir -p "$HOME/.config/unity3d/Unity/licenses"
+              printf '\''%s'\'' "$UNITY_LICENSE" > "$HOME/.config/unity3d/Unity/licenses/UnityEntitlementLicense.xml"
               /opt/unity/Editor/Unity -batchmode -nographics -quit \
                 -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
                 -projectPath /project \
