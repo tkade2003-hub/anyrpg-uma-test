@@ -97,6 +97,8 @@ jobs:
           allowDirtyBuild: true
 
       - name: Return the license
+        continue-on-error: true
+        
         if: always()
         uses: game-ci/unity-return-license@v2
         env:
