@@ -36,11 +36,16 @@ jobs:
             -e UNITY_EMAIL -e UNITY_PASSWORD \
             -v "$PWD:/project" -w /project \
             unityci/editor:ubuntu-6000.3.10f1-webgl-3 \
-            /opt/unity/Editor/Unity -batchmode -nographics -quit \
-            -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
-            -projectPath /project \
-            -executeMethod Stage1Build.BuildWebGL \
-            -logFile /dev/stdout
+            bash -c '
+              /opt/unity/Editor/Unity -batchmode -nographics -quit \
+                -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
+                -logFile /dev/stdout
+              /opt/unity/Editor/Unity -batchmode -nographics -quit \
+                -username "$UNITY_EMAIL" -password "$UNITY_PASSWORD" \
+                -projectPath /project \
+                -executeMethod Stage1Build.BuildWebGL \
+                -logFile /dev/stdout
+            '
 
       - name: Upload the WebGL build
         if: always()
