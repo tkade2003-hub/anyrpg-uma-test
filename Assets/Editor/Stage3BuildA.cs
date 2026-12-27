@@ -23,7 +23,7 @@ public static class Stage3BuildA
             throw new Exception("STAGE3A Addressables settings not found");
 
         // The player build in step B must reuse this content build, not rebuild.
-        settings.BuildAddressablesWithPlayerBuild = PlayerBuildOption.DoNotBuildWithPlayer;
+        settings.BuildAddressablesWithPlayerBuild = AddressableAssetSettings.PlayerBuildOption.DoNotBuildWithPlayer;
         EditorUtility.SetDirty(settings);
         AssetDatabase.SaveAssets();
         Debug.Log("STAGE3A BuildAddressablesWithPlayerBuild set to DoNotBuildWithPlayer");

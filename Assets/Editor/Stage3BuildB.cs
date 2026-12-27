@@ -45,7 +45,7 @@ public static class Stage3BuildB
         var settings = AddressableAssetSettingsDefaultObject.Settings;
         if (settings != null)
         {
-            settings.BuildAddressablesWithPlayerBuild = PlayerBuildOption.DoNotBuildWithPlayer;
+            settings.BuildAddressablesWithPlayerBuild = AddressableAssetSettings.PlayerBuildOption.DoNotBuildWithPlayer;
             EditorUtility.SetDirty(settings);
             AssetDatabase.SaveAssets();
             Debug.Log("STAGE3B BuildAddressablesWithPlayerBuild = " + settings.BuildAddressablesWithPlayerBuild);
