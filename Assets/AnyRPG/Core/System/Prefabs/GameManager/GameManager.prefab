@@ -7284,7 +7284,7 @@ MonoBehaviour:
   allowClickToMove: 0
   allowAutoAttack: 1
   systemAnimationProfileName: System Default Animation Profile
-  syncMovementAnimationSpeed: 0
+  syncMovementAnimationSpeed: 1
   defaultAnimationProfileName: Human
   defaultAnimatorController: {fileID: 9100000, guid: 547e6a8928ecb2d49b24c599db6d49c9,
     type: 2}
