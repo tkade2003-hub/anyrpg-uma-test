@@ -219,6 +219,14 @@ namespace AnyRPG {
                 characterAnimationEventReceiver = animator.gameObject.AddComponent<UnitAnimationEventReceiver>();
             }
             characterAnimationEventReceiver.Setup(unitController);
+
+            // attach the procedural locomotion polish (foot planting and
+            // body lean); it stays inert on any animator that does not
+            // carry a human avatar
+            if (animator.GetComponent<LocomotionPolish>() == null) {
+                animator.gameObject.AddComponent<LocomotionPolish>();
+            }
+
             InitializeAnimator();
             //unitController.UnitModelController.OnModelCreated += HandleModelCreated;
         }
@@ -782,12 +790,12 @@ namespace AnyRPG {
             if (Mathf.Abs(varValue.z) < 0.001f) varValue.z = 0f;
 
             if (rotateModelMode) {
-                SetFloat("Velocity X", 0f);
-                SetFloat("Velocity Z", Mathf.Abs(varValue.magnitude));
+                SetFloatDamped("Velocity X", 0f, locomotionDampTime);
+                SetFloatDamped("Velocity Z", Mathf.Abs(varValue.magnitude), locomotionDampTime);
             } else {
                 // if model is not rotated, send through the normal values
-                SetFloat("Velocity X", varValue.x);
-                SetFloat("Velocity Z", varValue.z);
+                SetFloatDamped("Velocity X", varValue.x, locomotionDampTime);
+                SetFloatDamped("Velocity Z", varValue.z, locomotionDampTime);
             }
             SetFloat("Velocity Y", varValue.y);
 
@@ -909,7 +917,7 @@ namespace AnyRPG {
                 return;
             }
             //Debug.Log($"{gameObject.name}.CharacterAnimator.SetTurnVelocity(" + varValue + ")");
-            SetFloat("TurnVelocity", varValue);
+            SetFloatDamped("TurnVelocity", varValue, turnDampTime);
         }
 
         public int GetInt(string varName) {
@@ -940,6 +948,18 @@ namespace AnyRPG {
                 if (ParameterExists(varName)) {
                     animator.SetBool(varName, varValue);
                 }
+            }
+        }
+
+        // Damp times for the locomotion parameters. Velocity and turn
+        // values melt toward their targets instead of snapping, which
+        // is what lets one move blend into the next instead of cutting.
+        private const float locomotionDampTime = 0.1f;
+        private const float turnDampTime = 0.08f;
+
+        public void SetFloatDamped(string varName, float varValue, float dampTime) {
+            if (animator != null && ParameterExists(varName)) {
+                animator.SetFloat(varName, varValue, dampTime, Time.deltaTime);
             }
         }
 
