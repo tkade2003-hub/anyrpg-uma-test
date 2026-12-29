@@ -327,6 +327,16 @@ namespace AnyRPG {
         public InputAction ActionButton84Action { get => actionButton84Action; }
         public Dictionary<string, InputActionNode> InputActionNodes { get => inputActionNodes; }
 
+        // Cosmo Reels touch layer: lets the touch input bridge register
+        // presses and holds on the same nodes the physical polling uses.
+        public InputActionNode GetInputActionNode(string actionName) {
+            InputActionNode node;
+            if (inputActionNodes.TryGetValue(actionName, out node)) {
+                return node;
+            }
+            return null;
+        }
+
         public override void Configure(SystemGameManager systemGameManager) {
             base.Configure(systemGameManager);
             levelManagerClient.OnLevelLoad += HandleLevelLoad;

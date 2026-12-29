@@ -137,6 +137,9 @@ namespace AnyRPG {
             }
             */
             inputManager.RegisterInput();
+            // Cosmo Reels touch layer: fold touch state into the same input
+            // fields and action nodes before any reader runs this frame.
+            CosmoReels.TouchInputBridge.ApplyTo(inputManager);
             CheckMouse();
 
             if (gamePadInputActive == false) {
