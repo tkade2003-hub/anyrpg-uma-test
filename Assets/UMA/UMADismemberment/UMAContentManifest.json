@@ -1,0 +1,331 @@
+{
+    "formatVersion": 2,
+    "requiredPluginApiVersion": 1,
+    "contentId": "dismemberment",
+    "contentVersion": "3.1.8",
+    "umaVersion": "3.1.8",
+    "requiredCoreVersion": "3.1.8",
+    "minimumCoreVersion": "3.1.8",
+    "maximumCoreVersionExclusive": "3.2.0",
+    "installRoot": "Assets/UMA/UMADismemberment",
+    "dependencies": [
+        "core"
+    ],
+    "requiredPaths": [
+        "Assets/UMA/UMADismemberment/Runtime/UMA.Dismemberment.Runtime.asmdef",
+        "Assets/UMA/UMADismemberment/Editor/UMA.Dismemberment.Editor.asmdef",
+        "Assets/UMA/UMADismemberment/Editor/DismembermentPluginActions.cs",
+        "Assets/UMA/UMADismemberment/UMAPluginDocumentation.json"
+    ],
+    "ownedPaths": [
+        "Assets/UMA/UMADismemberment/Documentation",
+        "Assets/UMA/UMADismemberment/Documentation/ArtistGuide.md",
+        "Assets/UMA/UMADismemberment/Documentation/Dismemberment.md",
+        "Assets/UMA/UMADismemberment/Editor",
+        "Assets/UMA/UMADismemberment/Editor/DismembermentPluginActions.cs",
+        "Assets/UMA/UMADismemberment/Editor/UMA.Dismemberment.Editor.asmdef",
+        "Assets/UMA/UMADismemberment/Editor/UmaDismembermentEditor.cs",
+        "Assets/UMA/UMADismemberment/README.md",
+        "Assets/UMA/UMADismemberment/Runtime",
+        "Assets/UMA/UMADismemberment/Runtime/DismemberedPiece.cs",
+        "Assets/UMA/UMADismemberment/Runtime/DismemberedPieceMaterialOwner.cs",
+        "Assets/UMA/UMADismemberment/Runtime/DismemberedRagdollBuilder.cs",
+        "Assets/UMA/UMADismemberment/Runtime/DismembermentAssemblyInfo.cs",
+        "Assets/UMA/UMADismemberment/Runtime/DismembermentCutSurface.cs",
+        "Assets/UMA/UMADismemberment/Runtime/DismembermentMeshBuilder.cs",
+        "Assets/UMA/UMADismemberment/Runtime/Resources",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/DismembermentCap.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/FallbackTrail.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/RuntimeDecalComposite.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SourceMask.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceCutComposite.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceCutPreview.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceField.shader",
+        "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceFluid.compute",
+        "Assets/UMA/UMADismemberment/Runtime/UMA.Dismemberment.Runtime.asmdef",
+        "Assets/UMA/UMADismemberment/Runtime/UMARuntimeSurfaceDecalController.cs",
+        "Assets/UMA/UMADismemberment/Runtime/UMASurfaceCutProfile.cs",
+        "Assets/UMA/UMADismemberment/Runtime/UMASurfaceCutSystem.cs",
+        "Assets/UMA/UMADismemberment/Runtime/UMASurfaceFluidFallbackTrail.cs",
+        "Assets/UMA/UMADismemberment/Runtime/UMASurfaceFluidProfile.cs",
+        "Assets/UMA/UMADismemberment/Runtime/UmaDismemberment.cs",
+        "Assets/UMA/UMADismemberment/UMAContentManifest.json",
+        "Assets/UMA/UMADismemberment/UMAPluginDocumentation.json"
+    ],
+    "assets": [
+        {
+            "path": "Assets/UMA/UMADismemberment/Documentation",
+            "guid": "06ac48e4f4581aa47ad1cdab4cdda24f",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 180,
+            "metaSha256": "eaa48c3e91a413edbe1307e3a0431980f33d70ec30e820903c501a7a91a4460e"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Documentation/ArtistGuide.md",
+            "guid": "791859e4c0893a040a2b3a2eb15cb2a2",
+            "bytes": 66958,
+            "sha256": "bd3fc4acdd781158d9ae73e0eea7e031643c3b66aaf236ac070138abde46dd5c",
+            "metaBytes": 165,
+            "metaSha256": "5fb57e510c117edf0a95e408b7f033fc1680c75284ccced007569abceefdfca3"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Documentation/Dismemberment.md",
+            "guid": "f2cffb1657609284c9e1542694bf95bf",
+            "bytes": 1550,
+            "sha256": "f128b8f3754e90227d31e9f8082d100ca5ef21174fd0dae4b197c21e673fda24",
+            "metaBytes": 165,
+            "metaSha256": "ea544f5e7263c6424324e25afde6b965d4f63cb413e239ec1330bb2d70e73976"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Editor",
+            "guid": "ead398147304c47459ef7186852d68d7",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 201,
+            "metaSha256": "38516afc2514f080364e171b96cab6ca9afd3ba5ede624f74853e2cffd71539a"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Editor/DismembermentPluginActions.cs",
+            "guid": "dda8c8da9e5c9834cbbaa0e153ffe5ab",
+            "bytes": 1018,
+            "sha256": "ea16a63d9f94b383c9b6ddbf10ea54f90931c301f9986c9a7f5c191652947b1e",
+            "metaBytes": 60,
+            "metaSha256": "c9a7bd0afe8f2a802cd8c8b82267b4bdebdba0a2b9e82cbf62e274ffcb367815"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Editor/UMA.Dismemberment.Editor.asmdef",
+            "guid": "68d409678fe24eac9e418b9aec1178b8",
+            "bytes": 507,
+            "sha256": "bb0030e0942e4b346302a803bb936003ee37d0becb8b6fa24f1c2ca1d30f3c23",
+            "metaBytes": 170,
+            "metaSha256": "f5c0a27120d1e4e57b47696e605e2944aacd494cef40c85fbb2fb763af518167"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Editor/UmaDismembermentEditor.cs",
+            "guid": "78476e1a835b94749ad29d382a208161",
+            "bytes": 15746,
+            "sha256": "dc592070dec3e90d4127555fb1e2f20a16a9c51ea4974ac54d4578b6f5ea000d",
+            "metaBytes": 275,
+            "metaSha256": "772b9cc151cf1d52e93bc1947ff95b9604baf0ffb54e512b5f9242f71e942472"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/README.md",
+            "guid": "e1538fb57dbd439783d04a6788d8dcc1",
+            "bytes": 11470,
+            "sha256": "55eddd58f8e4f4ab45c3eb01709c7aad360a2fab0f295dd4fa93e2ba10a54829",
+            "metaBytes": 159,
+            "metaSha256": "fea142d4111005520331ee89c9dc5d4ff41aec293edadb9ac792f5df782524a7"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime",
+            "guid": "6199876b87e885747858025e81801134",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 201,
+            "metaSha256": "6834407057d5118c1a5f4ad3275e4735a5d6b224ee0a52cf848975da2041a28f"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/DismemberedPiece.cs",
+            "guid": "453a5fc29f4a4dafaa82f8412abf682e",
+            "bytes": 1243,
+            "sha256": "771857e04882d1839b38d59cf85a61055e3dbe36536ae759be55fd8ef3b7dba7",
+            "metaBytes": 251,
+            "metaSha256": "3b13a60a153dd0136bff02af220a2d3d11912a48b143b61e4028114ef2df3d55"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/DismemberedPieceMaterialOwner.cs",
+            "guid": "a7e66c861e3c43b087472a214cb794fc",
+            "bytes": 995,
+            "sha256": "60764e64b3e47f2eeb6c51956d4cdd53a68d8f130282e3c9b380ff2bdca2dfc3",
+            "metaBytes": 62,
+            "metaSha256": "f38b8bc0fbcccb42e251faf16fb2cd9112ec49f3285f1d57fa87f67962e9a173"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/DismemberedRagdollBuilder.cs",
+            "guid": "c3ffbb3e903b0224fbbfcf74729ade77",
+            "bytes": 19099,
+            "sha256": "06da428d8deeb01f13c91686ece61a8f2a42832c0200966040de790d1669c006",
+            "metaBytes": 60,
+            "metaSha256": "4a51d50993f9ef674d89e52f793fdc409e29911108c88c550be43b03b314903b"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/DismembermentAssemblyInfo.cs",
+            "guid": "eb212ae50a124373b144dd4895540c1a",
+            "bytes": 166,
+            "sha256": "3b519a3dc7f49a84cfb310ffe29c210d97744bd596b2803fd72c7167cd0c8edd",
+            "metaBytes": 251,
+            "metaSha256": "4aafc6e0e7c1d112f03e8e993382601a26c31fec9170c3436417f75b5003db0a"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/DismembermentCutSurface.cs",
+            "guid": "607f1f3e2fc24db788b7afdcc0f5978e",
+            "bytes": 1724,
+            "sha256": "5dcc25ad030fa3cc17e8daaf12b53fa55088768a9306bf3e0338ebe250c4e02d",
+            "metaBytes": 62,
+            "metaSha256": "1d8ef6cb0e5afccd93768ebf9ce204dd27e5c617d3a49fbb0f679deb64730546"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/DismembermentMeshBuilder.cs",
+            "guid": "3a71e3dad46c418f9d0c8b39a4c4b011",
+            "bytes": 85476,
+            "sha256": "bb25988fb06d08dac19119fc654c31b4afe958280c4e2bee2635f363338a253b",
+            "metaBytes": 251,
+            "metaSha256": "53c7c41ebc16ad970f0d3d345f0ed9329e29a67924d84710ea0c2df58563d1db"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources",
+            "guid": "5915e1f921b24a38971f1c8e1d4eb9de",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 177,
+            "metaSha256": "b3fb0cf380b5034080e0af4b57c38134a635c8b3917ad04910c8bcf4a586e7c2"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA",
+            "guid": "a066bb5ec3d4452b86e76ec4b06a6db0",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 177,
+            "metaSha256": "2ad9641def66f33625a27feb75335bf258d1bbd368487a029263f2f6b011f3d3"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment",
+            "guid": "8e9964f0e2e04f30b006132911cd1d88",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 177,
+            "metaSha256": "05ddd867644302b3c6d3e5f385f29bdfc1b2aa701b705169634a001c2bd85ef5"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/DismembermentCap.shader",
+            "guid": "5b9d2ea03a874b3397dbe940ffcb0b1b",
+            "bytes": 2190,
+            "sha256": "fe86605e3b4a088cb2427ab46a2bd86c38a1b772ca7263baa2c2586ec50fe328",
+            "metaBytes": 289,
+            "metaSha256": "dfe9f4d937d6aea89c0fc2ffdec3f1bbd9d59496d1227e600c7b8ea80f8ccd5b"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/FallbackTrail.shader",
+            "guid": "a95f7bc4933646c69de8d179b55e13e1",
+            "bytes": 1164,
+            "sha256": "21f48841aaca20ca2eac30b2ce8a4a1b4ee9cffa61d84fbdb4b60db4d91be77c",
+            "metaBytes": 210,
+            "metaSha256": "4d437e315b3ec5c32176c45f6e1aca2f93055194b037d13adda032336984362c"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/RuntimeDecalComposite.shader",
+            "guid": "dba2bb26eb4147a584af9a31d61d4851",
+            "bytes": 4890,
+            "sha256": "2a429c2bc51099f2108b65bbd1e1a6be80f2bb787d33d549ad93d7b7c285fd7d",
+            "metaBytes": 210,
+            "metaSha256": "6cfd2ff0ed037c29cbd92ddbe2cabff6e3cc30acf11acb2db0694554e57dbf20"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SourceMask.shader",
+            "guid": "5357eedff7ee425cb76fa3d0c99bbde7",
+            "bytes": 2132,
+            "sha256": "5f07f778a0db822524a41f913d668f5d17d5539ffd095378a84a6ab11f3f974d",
+            "metaBytes": 210,
+            "metaSha256": "c681f930dc9cccb2814ae74c3fbb787b1df89eed837a69154ce5d2c3f68d66ee"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceCutComposite.shader",
+            "guid": "5dc1190288244a5d9273bb6abed14cc8",
+            "bytes": 2977,
+            "sha256": "827bfb16f7c424bb17e0ffc3d10174a2c2bd5b967cac508de600bfade445ecf7",
+            "metaBytes": 210,
+            "metaSha256": "c9a2cbdcc2ce49a458fed99f961ddccb56d0372892a31bf7c3fd8dc8edf26807"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceCutPreview.shader",
+            "guid": "9d9ad73b9c8b4831a4edfdac10ba89d1",
+            "bytes": 2600,
+            "sha256": "6320529fa60900417e6c633b26e5cc90bcfd2a30d89a9edf1f0658041678c73b",
+            "metaBytes": 210,
+            "metaSha256": "85c2ce3d5058a4955d2eadef2d915cbc1051cb890746a037827d5581fef5e91c"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceField.shader",
+            "guid": "c305d83b931c4459992a2f572a0c6714",
+            "bytes": 2491,
+            "sha256": "08a8358fac6bb7eb85899f055ad5c599792f07133d82886bdd582801c07a865c",
+            "metaBytes": 210,
+            "metaSha256": "606250295a52cd96583b32825024a24770a72aa48544ded4b4fc89c8118c8994"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/Resources/UMA/Dismemberment/SurfaceFluid.compute",
+            "guid": "3fa3f8f0ea2147ab838cce2b2803d9ec",
+            "bytes": 8646,
+            "sha256": "8beddcfed767b2e0ff3c28eb387ea59798e7eb8b5931f1c435449ac14ab415ad",
+            "metaBytes": 192,
+            "metaSha256": "6208dc9caa6edc646bce1a807747293cb4dd07943cda6c490c05427b09a39260"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UMA.Dismemberment.Runtime.asmdef",
+            "guid": "c620c32ddb80447cbe275f883a9d9328",
+            "bytes": 446,
+            "sha256": "5eb2e15b20d18a0d35cbcc3e46a023973696709e5c3c5704a8d44a4d9bdbad7b",
+            "metaBytes": 170,
+            "metaSha256": "0a6ff0cfd9efbdf1d85b63b60b0b7d9e1faf4038c977a1969e2cd97c1fe3733e"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UMARuntimeSurfaceDecalController.cs",
+            "guid": "9598db2b5340493b96fcb554ef6fb741",
+            "bytes": 142755,
+            "sha256": "d95761cb15e27360deead0dd3b8a4af3bd8d44e1246d1671e49e9ecaa7636bd7",
+            "metaBytes": 62,
+            "metaSha256": "76821b4c37b1a112882a62970b8e28eba70b58f17ea7b3bb805524bf67976416"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UMASurfaceCutProfile.cs",
+            "guid": "d54d2f2c6bdc4af587e1e985b447c901",
+            "bytes": 6154,
+            "sha256": "8bc276c26db91a3c08d2943dc04b0d3eb2f01b2b3803ed0700416a7fb7211387",
+            "metaBytes": 62,
+            "metaSha256": "db324027b99b9c583232c52f6b4739e02309f401433079775f1e573ee96c0f94"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UMASurfaceCutSystem.cs",
+            "guid": "2b31bdcd9ce84636a1d25995ca06f677",
+            "bytes": 66681,
+            "sha256": "09abd64769be5f54bae0f3bb8f367994a261723aa445d42fd0c336238022344b",
+            "metaBytes": 62,
+            "metaSha256": "91f13faabb8e244151edd3ceb411a3e683b216ed2e5df8b718b15bdea28d31cc"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UMASurfaceFluidFallbackTrail.cs",
+            "guid": "9c1c4e7a99c6477ba377449fb3fe7938",
+            "bytes": 6481,
+            "sha256": "d881657418cf0de9b03430c990c3bd312bb100c565ef3b87bb5cac99c6022dca",
+            "metaBytes": 62,
+            "metaSha256": "c71cecc4b58eb122a7b12cd3940efe2784de89e1db87db710aa13b346227ef04"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UMASurfaceFluidProfile.cs",
+            "guid": "3bd2ea52bbf64bed972149905ff40a42",
+            "bytes": 10161,
+            "sha256": "3c0fbc0fc0e420d377618fbb1cb3fb239a8398625c69ceece8f6724be093def6",
+            "metaBytes": 62,
+            "metaSha256": "577ef768dc987604011fedac481d3c5a14780d2eb2d2de88f12e1ed22da35418"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Runtime/UmaDismemberment.cs",
+            "guid": "72c61065c290a1d4cac4cc1c26739a17",
+            "bytes": 101543,
+            "sha256": "a2714b1dc9a99753d1bbaf6eacdec48a0d23d9517b6b31fa8b22d4074d778f75",
+            "metaBytes": 275,
+            "metaSha256": "98bbc2fb8a4063cf63f25fbe35d11d09ef493e2b2fefa290fe301d6d37b99856"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/UMAPluginDocumentation.json",
+            "guid": "4de4a16ffd3fdb14f947daa53b96dbb6",
+            "bytes": 115,
+            "sha256": "d3e3bbe497633deea320831415750712c047929658786fc639391b5d87785f65",
+            "metaBytes": 165,
+            "metaSha256": "bac23b7959df3b2d26c169e36712d19547efaeddef4772febe38de1a66fb89bb"
+        }
+    ]
+}

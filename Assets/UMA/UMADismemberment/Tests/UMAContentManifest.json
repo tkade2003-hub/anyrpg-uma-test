@@ -1,0 +1,60 @@
+{
+    "formatVersion": 2,
+    "requiredPluginApiVersion": 1,
+    "contentId": "dismemberment-tests",
+    "contentVersion": "3.1.8",
+    "umaVersion": "3.1.8",
+    "requiredCoreVersion": "3.1.8",
+    "minimumCoreVersion": "3.1.8",
+    "maximumCoreVersionExclusive": "3.2.0",
+    "installRoot": "Assets/UMA/UMADismemberment/Tests",
+    "dependencies": [
+        "core",
+        "dismemberment",
+        "test-framework"
+    ],
+    "requiredPaths": [
+        "Assets/UMA/UMADismemberment/Tests/Editor/UMA.Dismemberment.Editor.Tests.asmdef"
+    ],
+    "ownedPaths": [
+        "Assets/UMA/UMADismemberment/Tests/Editor",
+        "Assets/UMA/UMADismemberment/Tests/Editor/DismembermentMeshBuilderTests.cs",
+        "Assets/UMA/UMADismemberment/Tests/Editor/SurfaceCutTests.cs",
+        "Assets/UMA/UMADismemberment/Tests/Editor/UMA.Dismemberment.Editor.Tests.asmdef",
+        "Assets/UMA/UMADismemberment/Tests/UMAContentManifest.json"
+    ],
+    "assets": [
+        {
+            "path": "Assets/UMA/UMADismemberment/Tests/Editor",
+            "guid": "243a5a2fddf94d6bb323e8a55f7681ad",
+            "bytes": 0,
+            "sha256": "",
+            "metaBytes": 177,
+            "metaSha256": "d513b1731b25130c54a49d4fd7ccf015463871d67d23a5c5864931850cf7598d"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Tests/Editor/DismembermentMeshBuilderTests.cs",
+            "guid": "0d371f30f37c45358085157a1ce18c90",
+            "bytes": 69992,
+            "sha256": "5ab61ece41dc63f4a84d386de83a24d23910259be8d03c4d969769bbe441be37",
+            "metaBytes": 251,
+            "metaSha256": "98af3bd7d42416dec2eaa606104f51da7471101ba248067ed256f2e31699dc97"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Tests/Editor/SurfaceCutTests.cs",
+            "guid": "8f50d92c09c849bf8728ba9d272ca2a1",
+            "bytes": 13798,
+            "sha256": "e7cec86210f01b4602a426aa62deb25673849478dceeff040f21dcfe5b7ef6aa",
+            "metaBytes": 62,
+            "metaSha256": "c9572c25146a5d4502a49aa249f86b4dfda52b9d78e21d340d460640469a9141"
+        },
+        {
+            "path": "Assets/UMA/UMADismemberment/Tests/Editor/UMA.Dismemberment.Editor.Tests.asmdef",
+            "guid": "d3fedf9d232a49f9958be21e4779b97d",
+            "bytes": 851,
+            "sha256": "d3e3bfe76cfe4c4343bfac6409ca26084b36becfa2e236db6bd78a5db640d68c",
+            "metaBytes": 170,
+            "metaSha256": "404c3a4e0bcac151b496ef43bc6d0d7e213e23497528780690611aa58ff2fea5"
+        }
+    ]
+}

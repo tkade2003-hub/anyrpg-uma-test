@@ -1,0 +1,313 @@
+{
+  "abilities": [
+    {
+      "castTimeSeconds": 0,
+      "className": "Ember Knight",
+      "cooldownSeconds": 4,
+      "effectKind": "directAttack",
+      "learnLevel": 1,
+      "maxRangeMeters": 3,
+      "name": "Ember Slash",
+      "powerResource": "Rage",
+      "resourceCost": 0
+    },
+    {
+      "castTimeSeconds": 0.5,
+      "className": "Ember Knight",
+      "cooldownSeconds": 6,
+      "effectKind": "projectile",
+      "learnLevel": 1,
+      "maxRangeMeters": 25,
+      "name": "Ember Bolt",
+      "powerResource": "Rage",
+      "resourceCost": 10
+    }
+  ],
+  "classes": [
+    {
+      "armorClass": "Plate",
+      "name": "Ember Knight",
+      "powerResource": "Rage",
+      "primaryStats": [
+        {
+          "budgetPerLevel": 5,
+          "stat": "Strength"
+        },
+        {
+          "budgetPerLevel": 3,
+          "stat": "Stamina"
+        }
+      ],
+      "specialization": null,
+      "startingEquipment": [
+        "Copper Plate Armor",
+        "Copper Plate Boots",
+        "Copper Plate Legs",
+        "Copper Plate Helm"
+      ],
+      "weaponSkills": [
+        "One Hand Sword",
+        "Shield"
+      ]
+    }
+  ],
+  "crafting": {
+    "lootTables": [
+      {
+        "groupChancePercent": 100,
+        "items": [
+          {
+            "dropChancePercent": 50,
+            "itemName": "Health Potion",
+            "maxDrops": 1,
+            "minDrops": 1
+          }
+        ],
+        "name": "Ash Wolf Loot",
+        "owner": "Ash Wolf"
+      },
+      {
+        "groupChancePercent": 100,
+        "items": [
+          {
+            "dropChancePercent": 40,
+            "itemName": "Health Potion",
+            "maxDrops": 2,
+            "minDrops": 1
+          }
+        ],
+        "name": "Cinder Boar Loot",
+        "owner": "Cinder Boar"
+      },
+      {
+        "groupChancePercent": 100,
+        "items": [
+          {
+            "dropChancePercent": 100,
+            "itemName": "Health Potion",
+            "maxDrops": 3,
+            "minDrops": 2
+          }
+        ],
+        "name": "Emberfiend Loot",
+        "owner": "Emberfiend"
+      }
+    ],
+    "recipes": [],
+    "skills": []
+  },
+  "economy": {
+    "currencies": [
+      {
+        "exchangeFromPrevious": 100,
+        "name": "Copper"
+      },
+      {
+        "exchangeFromPrevious": 100,
+        "name": "Silver"
+      },
+      {
+        "exchangeFromPrevious": 0,
+        "name": "Gold"
+      }
+    ],
+    "sinks": []
+  },
+  "enemies": [
+    {
+      "abilities": [],
+      "boss": false,
+      "levelMax": 3,
+      "levelMin": 1,
+      "lootTable": "Ash Wolf Loot",
+      "name": "Ash Wolf",
+      "role": "stalker",
+      "toughness": "World",
+      "zone": "Emberfall Wilds"
+    },
+    {
+      "abilities": [],
+      "boss": false,
+      "levelMax": 4,
+      "levelMin": 2,
+      "lootTable": "Cinder Boar Loot",
+      "name": "Cinder Boar",
+      "role": "brute",
+      "toughness": "World",
+      "zone": "Emberfall Wilds"
+    },
+    {
+      "abilities": [],
+      "boss": true,
+      "levelMax": 5,
+      "levelMin": 3,
+      "lootTable": "Emberfiend Loot",
+      "name": "Emberfiend",
+      "role": "boss",
+      "toughness": "Solo Dungeon Boss",
+      "zone": "Emberfall Wilds"
+    }
+  ],
+  "gameName": "Emberfall",
+  "meta": {
+    "achievements": [],
+    "mailbox": true,
+    "worldMap": true
+  },
+  "npcs": [
+    {
+      "dialogTopics": [],
+      "name": "Elder Maren",
+      "role": "questGiver",
+      "skill": null,
+      "vendorCollection": null,
+      "zone": "Emberfall Town"
+    }
+  ],
+  "playerCharacter": {
+    "appearanceCreator": false,
+    "colors": {
+      "Eyes": "Eyes 3",
+      "Hair": "Hair 6",
+      "Skin": "Skin 4"
+    },
+    "dna": {
+      "belly": 0.3,
+      "height": 0.55,
+      "upperMuscle": 0.6,
+      "upperWeight": 0.45
+    },
+    "faction": "Blue",
+    "race": "Human",
+    "startingWardrobe": [
+      "MaleLeatherArmor",
+      "MaleLeatherPants",
+      "MaleLeatherBoots",
+      "MaleLeatherGloves",
+      "MaleLeatherShoulders"
+    ],
+    "umaRaceData": "HumanMale",
+    "unitProfile": "UMA Human Male"
+  },
+  "progression": {
+    "deathCostPercent": 0,
+    "respawnZone": "Emberfall Town"
+  },
+  "quests": [
+    {
+      "currencyName": "Gold",
+      "currencyReward": 5,
+      "giver": "Elder Maren",
+      "itemRewards": [],
+      "mainLine": true,
+      "name": "Wolf Trouble",
+      "prerequisite": null,
+      "repeatable": false,
+      "targetCount": 3,
+      "targetName": "Ash Wolf",
+      "type": "kill",
+      "xpReward": 150,
+      "zone": "Emberfall Town"
+    },
+    {
+      "currencyName": "Gold",
+      "currencyReward": 15,
+      "giver": "Elder Maren",
+      "itemRewards": [
+        "Health Potion"
+      ],
+      "mainLine": true,
+      "name": "The Emberfiend",
+      "prerequisite": "Wolf Trouble",
+      "repeatable": false,
+      "targetCount": 1,
+      "targetName": "Emberfiend",
+      "type": "kill",
+      "xpReward": 400,
+      "zone": "Emberfall Town"
+    }
+  ],
+  "systemConfiguration": {
+    "allowAutoAttack": true,
+    "allowClickToMove": true,
+    "allowFirstPersonCamera": false,
+    "cameraViewMode": "Free",
+    "characterSelectionType": "DefaultCharacter",
+    "defaultBankSlots": 48,
+    "defaultInventorySlots": 40,
+    "defaultStartingZone": "Emberfall Town",
+    "enableLeashing": true,
+    "experienceBase": 100,
+    "experienceGrowthPercent": 20,
+    "fallDamageMinDistance": 10,
+    "fallDamagePerMeter": 2,
+    "killCurrencyPerLevel": 1,
+    "killXPPerLevel": 100,
+    "maxBankBags": 8,
+    "maxInventoryBags": 5,
+    "maxLevel": 20,
+    "newGameAppearance": false,
+    "newGameClass": false,
+    "newGameFaction": false,
+    "newGameRace": false,
+    "newGameSpecialization": false,
+    "questCurrencyPerLevel": 1,
+    "questLogSize": 25,
+    "questXPPerLevel": 100,
+    "runSpeed": 7,
+    "swimSpeed": 3,
+    "timeOfDaySpeed": 1,
+    "useFallDamage": false,
+    "useNewGameWindow": true,
+    "vendorPriceMultiplier": 0.25,
+    "walkSpeed": 2,
+    "weaponDPSBudgetPerLevel": 2.5
+  },
+  "template": "anyrpg-uma",
+  "zones": [
+    {
+      "allowMount": true,
+      "ambientProfile": null,
+      "connections": [
+        "Emberfall Wilds"
+      ],
+      "levelMax": 5,
+      "levelMin": 1,
+      "musicProfile": null,
+      "name": "Emberfall Town",
+      "noWeatherWeight": 10,
+      "sceneKit": "town",
+      "sunAngle": 55,
+      "weather": [
+        {
+          "profile": "Rain",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "allowMount": true,
+      "ambientProfile": null,
+      "connections": [
+        "Emberfall Town"
+      ],
+      "levelMax": 5,
+      "levelMin": 1,
+      "musicProfile": null,
+      "name": "Emberfall Wilds",
+      "noWeatherWeight": 8,
+      "sceneKit": "wilds",
+      "sunAngle": 40,
+      "weather": [
+        {
+          "profile": "Fog",
+          "weight": 6
+        },
+        {
+          "profile": "Rain",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}
